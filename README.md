@@ -32,6 +32,7 @@ Este es un proyecto académico sobre el impacto de las tecnologías digitales en
 ## Universidad
 
 Universidad de la Costa  
+Estudiante: Jorge Perez
 Asignatura: Desarrollo Web  
 Profesor: José Manuel Santos  
 2026
